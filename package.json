@@ -1,0 +1,16 @@
+{
+  "name": "tennissource-web-api",
+  "version": "1.0.0",
+  "description": "Web API for TennisSource",
+  "license": "ISC",
+  "author": "Ryan. S",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
